@@ -1,0 +1,14 @@
+name: mirror-symmetric pyramid cubature
+integral-type: single
+integrand: f(x)
+exact:
+  - type: polynomial
+    degree: n
+notes:
+  - The 22 nodes are strictly interior and all weights are positive. Eight nodes lie on the diagonal mirror plane and the remaining fourteen form seven reflected pairs.
+references:
+  - type: misc
+    title: A 22-point degree-six cubature rule on the square pyramid
+    author: anotb
+    year: 2026
+    url: https://github.com/anotb/discovery-notes/tree/7fb67af5b62dafe3e50ed6d7d2c753520a8b1c7d/pyramid-cubature
