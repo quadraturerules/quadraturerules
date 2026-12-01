@@ -16,9 +16,9 @@ references:
     title: A 30-point degree-seven cubature rule on the square pyramid
     author: anotb
     year: 2026
-    url: https://github.com/anotb/discovery-notes/tree/main/pyramid-cubature/degree-seven
+    url: https://github.com/anotb/discovery-notes/tree/96828779ef3109ceceb2008c0c22d81b79c8fe98/pyramid-cubature/degree-seven
   - type: misc
     title: A 41-point degree-eight cubature rule on the square pyramid
     author: anotb
     year: 2026
-    url: https://github.com/anotb/discovery-notes/tree/main/pyramid-cubature/degree-eight
+    url: https://github.com/anotb/discovery-notes/tree/96828779ef3109ceceb2008c0c22d81b79c8fe98/pyramid-cubature/degree-eight
