@@ -1,0 +1,24 @@
+name: mirror-symmetric pyramid cubature
+integral-type: single
+integrand: f(x)
+exact:
+  - type: polynomial
+    degree: n
+notes:
+  - All three rules have strictly interior nodes and positive weights. The 22-node degree-six rule has eight nodes fixed by x-y exchange and seven reflected pairs. The 30-node degree-seven rule has two diagonal mirrors and a half-turn. The 41-node degree-eight rule has thirteen nodes fixed by x-y exchange and fourteen reflected pairs.
+references:
+  - type: misc
+    title: A 22-point degree-six cubature rule on the square pyramid
+    author: anotb
+    year: 2026
+    url: https://github.com/anotb/discovery-notes/tree/7fb67af5b62dafe3e50ed6d7d2c753520a8b1c7d/pyramid-cubature
+  - type: misc
+    title: A 30-point degree-seven cubature rule on the square pyramid
+    author: anotb
+    year: 2026
+    url: https://github.com/anotb/discovery-notes/tree/96828779ef3109ceceb2008c0c22d81b79c8fe98/pyramid-cubature/degree-seven
+  - type: misc
+    title: A 41-point degree-eight cubature rule on the square pyramid
+    author: anotb
+    year: 2026
+    url: https://github.com/anotb/discovery-notes/tree/96828779ef3109ceceb2008c0c22d81b79c8fe98/pyramid-cubature/degree-eight

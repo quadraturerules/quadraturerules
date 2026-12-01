@@ -98,6 +98,13 @@ def functions(e, degree, domain):
                     for i in range(d + 1)
                     for j in range(d + 1 - i)
                 ]
+            elif domain == "square-based pyramid":
+                return [
+                    x[0] ** i * x[1] ** j * x[2] ** k
+                    for i in range(d + 1)
+                    for j in range(d + 1 - i)
+                    for k in range(d + 1 - i - j)
+                ]
             else:
                 raise ValueError(f"Unsupported domain: {domain}")
         case _:
@@ -116,6 +123,8 @@ def integral(f, domain):
             return float(f.integrate((x[0], 0, 1 - x[1] - x[2]), (x[1], 0, 1 - x[2]), (x[2], 0, 1)))
         case "hexahedron":
             return float(f.integrate((x[0], 0, 1), (x[1], 0, 1), (x[2], 0, 1)))
+        case "square-based pyramid":
+            return float(f.integrate((x[0], 0, 1 - x[2]), (x[1], 0, 1 - x[2]), (x[2], 0, 1)))
         case _:
             raise ValueError(f"Unsupported domain: {domain}")
 
@@ -160,6 +169,9 @@ def test_exact(family, rule):
         case "hexahedron":
             mapped_pts = [[i[1], i[2], i[4]] for i in pts]
             volume = 1
+        case "square-based pyramid":
+            mapped_pts = [[i[1] + i[3], i[2] + i[3], i[4]] for i in pts]
+            volume = 1 / 3
         case _:
             raise ValueError(f"Unsupported domain: {info['domain']}")
 
