@@ -5,9 +5,6 @@ integral-type: single
 integrand: f(x)
 notes:
   - The points are the roots of a Chebyshev polynomial of the first kind (the Chebyshev–Gauss points), mapped to the interval
-  - This is an open rule, so neither endpoint of the interval is a point
-  - A Fejér type 1 rule with n points integrates polynomials of degree n-1 exactly (degree n if n is odd)
-  - All the weights are positive
 references:
   - title: Mechanische Quadraturen mit positiven Cotesschen Zahlen
     author:
