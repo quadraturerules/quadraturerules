@@ -1,6 +1,6 @@
-name: Fejér type 1
+name: Fejer type 1
 alt-names:
-  - Fejér's first rule
+  - Fejer's first rule
 integral-type: single
 integrand: f(x)
 notes:
@@ -8,7 +8,7 @@ notes:
 references:
   - title: Mechanische Quadraturen mit positiven Cotesschen Zahlen
     author:
-      - Fejér, Lipót
+      - Fejer, Lipot
     journal: Mathematische Zeitschrift
     volume: 37
     year: 1933
@@ -17,7 +17,7 @@ references:
     doi: 10.1007/BF01474575
   - title: On the infinite sequences arising in the theories of harmonic analysis, of interpolation, and of mechanical quadratures
     author:
-      - Fejér, Lipót
+      - Fejer, Lipot
     journal: Bulletin of the American Mathematical Society
     volume: 39
     year: 1933
