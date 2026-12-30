@@ -1,0 +1,11 @@
+name: Xu symmetric
+integral-type: single
+integrand: f(x)
+exact:
+  - type: polynomial
+    degree: n
+notes:
+  - All four rules are fully symmetric, strictly positive, and strictly interior for total polynomial degree n.
+  - Square-based pyramid (D4 symmetry): order 12 (118 points), order 14 (174 points), and order 16 (251 points).
+  - Triangular prism (D3 x Z2 symmetry, total degree): order 13 (145 points).
+  - Verified in extended precision against all raw 3D monomials of total degree up to n (maximum absolute error below 5e-41) and certified with interval-arithmetic Krawczyk existence proofs.

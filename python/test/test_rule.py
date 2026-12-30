@@ -92,7 +92,12 @@ def functions(e, degree, domain):
                 return [x[0] ** d]
             elif domain in ["triangle", "quadrilateral"]:
                 return [x[0] ** (d - i) * x[1] ** i for i in range(d + 1)]
-            elif domain in ["tetrahedron", "hexahedron"]:
+            elif domain in [
+                "tetrahedron",
+                "hexahedron",
+                "square-based pyramid",
+                "triangular prism",
+            ]:
                 return [
                     x[0] ** (d - i - j) * x[1] ** i * x[2] ** j
                     for i in range(d + 1)
@@ -116,6 +121,10 @@ def integral(f, domain):
             return float(f.integrate((x[0], 0, 1 - x[1] - x[2]), (x[1], 0, 1 - x[2]), (x[2], 0, 1)))
         case "hexahedron":
             return float(f.integrate((x[0], 0, 1), (x[1], 0, 1), (x[2], 0, 1)))
+        case "square-based pyramid":
+            return float(f.integrate((x[0], 0, 1 - x[2]), (x[1], 0, 1 - x[2]), (x[2], 0, 1)))
+        case "triangular prism":
+            return float(f.integrate((x[0], 0, 1 - x[1]), (x[1], 0, 1), (x[2], 0, 1)))
         case _:
             raise ValueError(f"Unsupported domain: {domain}")
 
@@ -160,6 +169,12 @@ def test_exact(family, rule):
         case "hexahedron":
             mapped_pts = [[i[1], i[2], i[4]] for i in pts]
             volume = 1
+        case "square-based pyramid":
+            mapped_pts = [[i[1] + i[3], i[2] + i[3], i[4]] for i in pts]
+            volume = 1 / 3
+        case "triangular prism":
+            mapped_pts = [[i[1] + i[4], i[2] + i[5], i[3] + i[4] + i[5]] for i in pts]
+            volume = 1 / 2
         case _:
             raise ValueError(f"Unsupported domain: {info['domain']}")
 

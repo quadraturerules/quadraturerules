@@ -30,6 +30,7 @@ qpy_map = {
     "Q000011": {"interval": lambda order: quadpy.c1.chebyshev_gauss_1(order + 1)},
     "Q000012": {"interval": lambda order: quadpy.c1.chebyshev_gauss_2(order + 1)},
     "Q000013": {"interval": lambda order: quadpy.c1.fejer_1(order + 1)},
+    "Q000014": None,
 }
 
 
